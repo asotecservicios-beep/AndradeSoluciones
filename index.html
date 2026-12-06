@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ASOTEC — Andrade Soluciones Tecnológicas. Desarrollo de software a medida, automatización con inteligencia artificial, optimización de sistemas y soporte TI." />
+  <meta name="theme-color" content="#020617" />
+  <title>ASOTEC — Andrade Soluciones Tecnológicas</title>
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+
+  <!-- Resplandores ambientales y retícula sutil -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="glow-orb glow-orb--blue"></div>
+    <div class="glow-orb glow-orb--cyan"></div>
+    <div class="glow-orb glow-orb--bottom"></div>
+  </div>
+
+  <!-- Barra de navegación fija -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="brand" aria-label="ASOTEC — Andrade Soluciones Tecnológicas, ir al inicio">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="brand-grad" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#3B82F6"/>
+                <stop offset="100%" stop-color="#22D3EE"/>
+              </linearGradient>
+            </defs>
+            <rect x="1" y="1" width="34" height="34" rx="9" fill="rgba(15, 23, 42, 0.9)" stroke="url(#brand-grad)" stroke-opacity="0.45" stroke-width="1.5"/>
+            <path d="M18 8L27 27H22.6L20.7 22.8H15.3L13.4 27H9L18 8ZM18 13.8L16.4 18.9H19.6L18 13.8Z" fill="url(#brand-grad)"/>
+            <circle cx="27" cy="9.5" r="2" fill="#22D3EE"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">ASOTEC</span>
+          <span class="brand__subtitle">Andrade Soluciones Tecnológicas</span>
+        </span>
+      </a>
+
+      <nav class="navbar__nav" aria-label="Navegación principal">
+        <ul class="navbar__links">
+          <li><a href="#servicios" class="nav-link">Servicios</a></li>
+          <li><a href="#proceso" class="nav-link">Cómo trabajamos</a></li>
+          <li><a href="#beneficios" class="nav-link">Por qué elegirnos</a></li>
+          <li><a href="#contacto" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#contacto" class="btn btn--primary btn--sm navbar__cta">Cotizar</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil desplegable -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav class="container mobile-menu__inner" aria-label="Navegación móvil">
+        <a href="#servicios" class="mobile-menu__link">Servicios</a>
+        <a href="#proceso" class="mobile-menu__link">Cómo trabajamos</a>
+        <a href="#beneficios" class="mobile-menu__link">Por qué elegirnos</a>
+        <a href="#contacto" class="mobile-menu__link">Contacto</a>
+        <a href="#contacto" class="btn btn--primary mobile-menu__cta">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero interactivo (dos columnas en escritorio) -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <!-- Columna izquierda -->
+        <div class="hero__content reveal">
+          <div class="hero__badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Software a medida · IA aplicada · Soporte TI</span>
+          </div>
+
+          <h1 class="hero__title">
+            Tecnología inteligente para <span class="text-gradient">escalar y automatizar</span> tu negocio
+          </h1>
+
+          <p class="hero__subtitle">
+            En <strong>ASOTEC</strong> diseñamos software y sitios web a la medida, integramos flujos con Inteligencia Artificial y mantenemos tu infraestructura tecnológica estable, rápida y segura.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#contacto" class="btn btn--primary btn--lg">
+              <span>Solicitar cotización</span>
+              <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#servicios" class="btn btn--ghost btn--lg">Ver servicios</a>
+          </div>
+
+          <ul class="hero__highlights" aria-label="Ventajas principales">
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 10.5 3.2 3.2L15 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Trato directo y sin rodeos</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 10.5 3.2 3.2L15 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Entregas ágiles por etapas</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m5 10.5 3.2 3.2L15 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Soporte confiable continuo</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Columna derecha: Tarjeta interactiva dashboard/terminal -->
+        <div class="hero__visual reveal" data-reveal-delay="120">
+          <div class="console-card glass-card">
+            <div class="console-card__topbar">
+              <div class="console-card__dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="console-card__title">asotec-core.panel</span>
+              <span class="console-card__live" id="consoleLiveBadge">
+                <span class="status-dot status-dot--cyan" aria-hidden="true"></span>
+                <span id="consoleStatusText">Despliegue activo</span>
+              </span>
+            </div>
+
+            <!-- Pestañas interactivas -->
+            <div class="console-tabs" role="tablist" aria-label="Áreas tecnológicas de ASOTEC">
+              <button
+                type="button"
+                class="console-tab is-active"
+                role="tab"
+                id="tab-desarrollo"
+                aria-selected="true"
+                aria-controls="consolePanel"
+                data-tab="desarrollo"
+              >
+                Desarrollo
+              </button>
+              <button
+                type="button"
+                class="console-tab"
+                role="tab"
+                id="tab-ia"
+                aria-selected="false"
+                aria-controls="consolePanel"
+                data-tab="ia"
+              >
+                IA &amp; Flujos
+              </button>
+              <button
+                type="button"
+                class="console-tab"
+                role="tab"
+                id="tab-soporte"
+                aria-selected="false"
+                aria-controls="consolePanel"
+                data-tab="soporte"
+              >
+                Soporte TI
+              </button>
+            </div>
+
+            <!-- Contenido dinámico del panel -->
+            <div
+              class="console-panel"
+              id="consolePanel"
+              role="tabpanel"
+              aria-labelledby="tab-desarrollo"
+              aria-live="polite"
+            >
+              <div class="console-panel__header">
+                <div>
+                  <span class="console-panel__eyebrow" id="panelEyebrow">Arquitectura Web &amp; APIs</span>
+                  <h2 class="console-panel__heading" id="panelHeading">Plataforma a la medida en producción</h2>
+                </div>
+                <span class="console-panel__tag" id="panelTag">v2.4 · Estable</span>
+              </div>
+
+              <div class="console-metrics" id="panelMetrics">
+                <div class="metric-box">
+                  <span class="metric-box__label">Rendimiento</span>
+                  <strong class="metric-box__value">99 / 100</strong>
+                  <span class="metric-box__meta">Core Web Vitals</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-box__label">Tiempo de carga</span>
+                  <strong class="metric-box__value">0.8 s</strong>
+                  <span class="metric-box__meta">Optimizado CDN</span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-box__label">Disponibilidad</span>
+                  <strong class="metric-box__value">99.9%</strong>
+                  <span class="metric-box__meta">Monitoreo activo</span>
+                </div>
+              </div>
+
+              <div class="console-terminal">
+                <div class="console-terminal__bar">
+                  <span id="terminalTitle">pipeline / build-release.log</span>
+                  <span class="console-terminal__badge" id="terminalBadge">CI/CD OK</span>
+                </div>
+                <pre class="console-terminal__code" id="terminalCode"><code><span class="t-muted">$</span> asotec deploy --target=production
+<span class="t-cyan">[✓]</span> Compilación modular y pruebas E2E superadas
+<span class="t-cyan">[✓]</span> API REST + Base de datos sincronizadas (24ms)
+<span class="t-blue">[→]</span> SSL activo · Versión lista para tus clientes</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Servicios -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Servicios</span>
+          <h2 class="section-title">Soluciones tecnológicas pensadas para operar mejor</h2>
+          <p class="section-subtitle">
+            Combinamos ingeniería de software, automatización inteligente y acompañamiento técnico para resolver necesidades concretas de tu empresa.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="glass-card service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M8 9 4 12l4 3m8-6 4 3-4 3m-2.5-9-3 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Desarrollo de software y páginas web a la medida</h3>
+            <p class="service-card__desc">
+              Creamos aplicaciones web, portales corporativos, landing pages de conversión y sistemas internos adaptados exactamente a tu flujo de trabajo.
+            </p>
+            <ul class="service-card__tags">
+              <li>Sitios web modernos</li>
+              <li>Paneles administrativos</li>
+              <li>APIs e integraciones</li>
+            </ul>
+            <a href="#contacto" class="service-card__link" data-service="Desarrollo de software y web a la medida">
+              <span>Cotizar este servicio</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="glass-card service-card reveal" data-reveal-delay="80">
+            <div class="service-card__icon service-card__icon--cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3v3m0 12v3M4.93 6.93l2.12 2.12m9.9 9.9 2.12 2.12M3 12h3m12 0h3M4.93 17.07l2.12-2.12m9.9-9.9 2.12-2.12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Automatización e integración con Inteligencia Artificial</h3>
+            <p class="service-card__desc">
+              Elimina tareas manuales repetitivas conectando tus herramientas con flujos automáticos, asistentes virtuales y modelos de IA enfocados en productividad.
+            </p>
+            <ul class="service-card__tags">
+              <li>Asistentes y bots IA</li>
+              <li>Automatización de flujos</li>
+              <li>Conexión CRM / WhatsApp</li>
+            </ul>
+            <a href="#contacto" class="service-card__link" data-service="Automatización e integración con IA">
+              <span>Cotizar este servicio</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="glass-card service-card reveal" data-reveal-delay="120">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 13a8 8 0 0 1 13.66-5.66L20 9.67M20 4v5.67h-5.67M20 11a8 8 0 0 1-13.66 5.66L4 14.33M4 20v-5.67h5.67" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Mejora, optimización y mantenimiento de sistemas existentes</h3>
+            <p class="service-card__desc">
+              Modernizamos plataformas lentas o desactualizadas, corregimos fallos críticos, mejoramos la seguridad y agregamos nuevas capacidades sin empezar de cero.
+            </p>
+            <ul class="service-card__tags">
+              <li>Optimización de velocidad</li>
+              <li>Corrección de errores</li>
+              <li>Nuevas funcionalidades</li>
+            </ul>
+            <a href="#contacto" class="service-card__link" data-service="Mejora y mantenimiento de sistemas">
+              <span>Cotizar este servicio</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="glass-card service-card reveal" data-reveal-delay="180">
+            <div class="service-card__icon service-card__icon--cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3 4 6.5v5.3c0 4.6 3.4 8.8 8 9.9 4.6-1.1 8-5.3 8-9.9V6.5L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="m9.2 12.2 1.9 1.9 3.8-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Soporte técnico y consultoría TI</h3>
+            <p class="service-card__desc">
+              Acompañamiento técnico confiable para resolver incidencias, estructurar respaldos, ordenar tu entorno digital y tomar decisiones tecnológicas acertadas.
+            </p>
+            <ul class="service-card__tags">
+              <li>Resolución de incidencias</li>
+              <li>Asesoría técnica clara</li>
+              <li>Continuidad operativa</li>
+            </ul>
+            <a href="#contacto" class="service-card__link" data-service="Soporte técnico y consultoría TI">
+              <span>Cotizar este servicio</span>
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10h10m0 0-4-4m4 4-4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Cómo trabajamos -->
+    <section class="section section--tinted" id="proceso">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Metodología</span>
+          <h2 class="section-title">Cómo trabajamos</h2>
+          <p class="section-subtitle">
+            Un proceso claro de principio a fin para que sepas exactamente qué se construye, cuándo se entrega y qué impacto genera.
+          </p>
+        </div>
+
+        <div class="process-track">
+          <div class="process-connector" aria-hidden="true"></div>
+
+          <article class="glass-card process-step reveal">
+            <div class="process-step__head">
+              <span class="process-step__number">01</span>
+              <span class="process-step__pill">Inicio</span>
+            </div>
+            <h3 class="process-step__title">Diagnóstico</h3>
+            <p class="process-step__desc">
+              Analizamos tus objetivos, tus herramientas actuales y los cuellos de botella para definir la ruta más efectiva.
+            </p>
+          </article>
+
+          <article class="glass-card process-step reveal" data-reveal-delay="70">
+            <div class="process-step__head">
+              <span class="process-step__number">02</span>
+              <span class="process-step__pill">Claridad</span>
+            </div>
+            <h3 class="process-step__title">Propuesta</h3>
+            <p class="process-step__desc">
+              Presentamos una solución concreta con alcance definido, arquitectura recomendada, tiempos reales e inversión transparente.
+            </p>
+          </article>
+
+          <article class="glass-card process-step reveal" data-reveal-delay="140">
+            <div class="process-step__head">
+              <span class="process-step__number">03</span>
+              <span class="process-step__pill">Ejecución</span>
+            </div>
+            <h3 class="process-step__title">Desarrollo e implementación</h3>
+            <p class="process-step__desc">
+              Construimos, integramos y probamos cada módulo con entregas parciales visibles para validar avances contigo.
+            </p>
+          </article>
+
+          <article class="glass-card process-step reveal" data-reveal-delay="210">
+            <div class="process-step__head">
+              <span class="process-step__number">04</span>
+              <span class="process-step__pill">Evolución</span>
+            </div>
+            <h3 class="process-step__title">Soporte continuo</h3>
+            <p class="process-step__desc">
+              Acompañamos la puesta en marcha, monitoreamos la estabilidad y realizamos mejoras evolutivas cuando tu negocio crece.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Por qué elegirnos -->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Por qué elegirnos</span>
+          <h2 class="section-title">Tecnología con criterio práctico y compromiso real</h2>
+          <p class="section-subtitle">
+            Sin tecnicismos innecesarios ni estructuras pesadas: nos enfocamos en construir herramientas que realmente uses y funcionen.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="glass-card benefit-card reveal">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M16 11c1.66 0 3-1.57 3-3.5S17.66 4 16 4s-3 1.57-3 3.5 1.34 3.5 3 3.5ZM8 11c1.66 0 3-1.57 3-3.5S9.66 4 8 4 5 5.57 5 7.5 6.34 11 8 11Zm0 2c-2.67 0-6 1.34-6 4v2h12v-2c0-2.66-3.33-4-6-4Zm8 0c-.39 0-.81.03-1.24.09 1.37.84 2.24 2.04 2.24 3.91v2h5v-2c0-2.66-3.33-4-6-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Trato directo</h3>
+            <p class="benefit-card__desc">
+              Conversas directamente con el equipo técnico que diseña e implementa tu proyecto, evitando teléfonos rotos.
+            </p>
+          </article>
+
+          <article class="glass-card benefit-card reveal" data-reveal-delay="70">
+            <div class="benefit-card__icon benefit-card__icon--cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Soluciones prácticas sin rodeos</h3>
+            <p class="benefit-card__desc">
+              Priorizamos lo que aporta valor inmediato a tu operación, evitando complejidad innecesaria o sobrecostos.
+            </p>
+          </article>
+
+          <article class="glass-card benefit-card reveal" data-reveal-delay="140">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 7v5l3.5 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Entregas ágiles</h3>
+            <p class="benefit-card__desc">
+              Trabajamos por hitos cortos y medibles para que veas resultados funcionales desde las primeras semanas.
+            </p>
+          </article>
+
+          <article class="glass-card benefit-card reveal" data-reveal-delay="210">
+            <div class="benefit-card__icon benefit-card__icon--cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M9 12.75 11.25 15 15 9.75M12 3c4.97 0 9 3.69 9 8.25 0 2.13-.88 4.07-2.34 5.53L19 21l-4.1-1.37c-.92.24-1.89.37-2.9.37-4.97 0-9-3.69-9-8.25S7.03 3 12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="benefit-card__title">Soporte confiable</h3>
+            <p class="benefit-card__desc">
+              Respuesta oportuna, mantenimiento preventivo y respaldo real cuando necesites ajustar o escalar tus sistemas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Contacto y Cotización -->
+    <section class="section section--contact" id="contacto">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contacto</span>
+          <h2 class="section-title">Cuéntanos qué necesitas resolver</h2>
+          <p class="section-subtitle">
+            Escríbenos directamente o solicita una cotización detallada. Te responderemos con una propuesta clara y sin compromiso.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Columna izquierda: Información de contacto directa -->
+          <div class="contact-info reveal">
+            <div class="glass-card contact-card">
+              <span class="contact-card__badge">Canales directos</span>
+              <h3 class="contact-card__title">Hablemos hoy sobre tu proyecto</h3>
+              <p class="contact-card__desc">
+                Si prefieres una conversación rápida para evaluar una idea, automatizar un proceso o resolver una incidencia técnica, contáctanos por tu canal favorito.
+              </p>
+
+              <div class="contact-channels">
+                <!-- WhatsApp -->
+                <div class="channel-item">
+                  <div class="channel-item__meta">
+                    <span class="channel-item__icon channel-item__icon--whatsapp" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M20 11.6a8 8 0 0 1-11.8 7.04L4 20l1.4-4.05A8 8 0 1 1 20 11.6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                        <path d="M9.4 8.9c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.1.2-.1.3 0 .5.4.8 1.2 1.6 2 2 .2.1.3.1.5 0l.6-.5c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .4-.3.8-.7 1-.7.3-1.8.4-3.3-.3-1.5-.7-2.9-2-3.6-3.5-.7-1.4-.6-2.5-.3-3.2Z" fill="currentColor"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <span class="channel-item__label">WhatsApp directo</span>
+                      <strong class="channel-item__value">+57 300 000 0000</strong>
+                    </div>
+                  </div>
+                  <a
+                    href="https://wa.me/573000000000?text=Hola%20ASOTEC%2C%20me%20gustar%C3%ADa%20solicitar%20informaci%C3%B3n%20sobre%20sus%20servicios%20tecnol%C3%B3gicos."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn--whatsapp"
+                  >
+                    <span>Escribir por WhatsApp</span>
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M6 14 14 6m0 0H7m7 0v7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </a>
+                </div>
+
+                <!-- Correo electrónico + botón copiar -->
+                <div class="channel-item">
+                  <div class="channel-item__meta">
+                    <span class="channel-item__icon channel-item__icon--mail" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="5" width="18" height="14" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+                        <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <span class="channel-item__label">Correo electrónico</span>
+                      <a href="mailto:contacto.asotec@gmail.com" class="channel-item__value channel-item__link" id="contactEmailText">
+                        contacto.asotec@gmail.com
+                      </a>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="btn btn--copy"
+                    id="copyEmailBtn"
+                    data-email="contacto.asotec@gmail.com"
+                    aria-label="Copiar correo electrónico contacto.asotec@gmail.com al portapapeles"
+                  >
+                    <svg class="copy-icon copy-icon--default" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <rect x="7" y="7" width="9" height="9" rx="2" stroke="currentColor" stroke-width="1.7"/>
+                      <path d="M13 7V5.5A1.5 1.5 0 0 0 11.5 4h-6A1.5 1.5 0 0 0 4 5.5v6A1.5 1.5 0 0 0 5.5 13H7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                    </svg>
+                    <svg class="copy-icon copy-icon--done" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="m4.5 10.5 3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span id="copyEmailLabel">Copiar correo</span>
+                  </button>
+                </div>
+              </div>
+
+              <p class="sr-only" id="copyStatus" aria-live="polite"></p>
+
+              <div class="contact-card__footer">
+                <span class="status-dot status-dot--cyan" aria-hidden="true"></span>
+                <span>Tiempo estimado de respuesta: menos de 24 horas hábiles.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna derecha: Formulario de cotización -->
+          <div class="contact-form-wrap reveal" data-reveal-delay="100">
+            <div class="glass-card form-card">
+              <form id="quoteForm" class="quote-form" novalidate>
+                <div class="form-card__head">
+                  <h3>Solicitar cotización</h3>
+                  <p>Completa los datos y te contactaremos con una estimación inicial.</p>
+                </div>
+
+                <div class="form-field">
+                  <label for="clientName" class="form-label">Nombre completo</label>
+                  <input
+                    type="text"
+                    id="clientName"
+                    name="name"
+                    class="form-input"
+                    placeholder="Ej. Laura Martínez"
+                    autocomplete="name"
+                    required
+                    aria-describedby="nameError"
+                  />
+                  <span class="form-error" id="nameError" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="clientEmail" class="form-label">Correo electrónico</label>
+                  <input
+                    type="email"
+                    id="clientEmail"
+                    name="email"
+                    class="form-input"
+                    placeholder="nombre@empresa.com"
+                    autocomplete="email"
+                    required
+                    aria-describedby="emailError"
+                  />
+                  <span class="form-error" id="emailError" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="serviceInterest" class="form-label">Servicio de interés</label>
+                  <div class="select-wrapper">
+                    <select
+                      id="serviceInterest"
+                      name="service"
+                      class="form-input form-select"
+                      required
+                      aria-describedby="serviceError"
+                    >
+                      <option value="">Selecciona una opción...</option>
+                      <option value="Desarrollo de software y web a la medida">Desarrollo de software y web a la medida</option>
+                      <option value="Automatización e integración con IA">Automatización e integración con IA</option>
+                      <option value="Mejora y mantenimiento de sistemas">Mejora y mantenimiento de sistemas</option>
+                      <option value="Soporte técnico y consultoría TI">Soporte técnico y consultoría TI</option>
+                      <option value="Proyecto integral / Consultoría general">Proyecto integral / Consultoría general</option>
+                    </select>
+                    <svg class="select-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="m6 8 4 4 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+                  <span class="form-error" id="serviceError" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="projectMessage" class="form-label">Mensaje</label>
+                  <textarea
+                    id="projectMessage"
+                    name="message"
+                    rows="4"
+                    class="form-input form-textarea"
+                    placeholder="Cuéntanos brevemente qué necesitas construir, automatizar o mejorar..."
+                    required
+                    aria-describedby="messageError"
+                  ></textarea>
+                  <span class="form-error" id="messageError" role="alert"></span>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--lg btn--full" id="submitQuoteBtn">
+                  <span>Enviar solicitud de cotización</span>
+                  <svg class="btn__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M4.167 10h11.666m0 0L10.833 5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </form>
+
+              <!-- Estado de confirmación elegante tras enviar -->
+              <div class="form-success" id="formSuccess" hidden aria-live="polite">
+                <div class="form-success__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="m8.5 12.4 2.4 2.4 4.8-5.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <h3 class="form-success__title">¡Solicitud enviada con éxito!</h3>
+                <p class="form-success__text" id="formSuccessMessage">
+                  Gracias por contactarnos. Revisaremos tu requerimiento y te responderemos muy pronto.
+                </p>
+                <div class="form-success__summary" id="formSuccessSummary"></div>
+                <button type="button" class="btn btn--ghost" id="resetFormBtn">Enviar otra consulta</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer minimalista -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__name">ASOTEC</span>
+        <span class="footer__sep" aria-hidden="true">—</span>
+        <span class="footer__tagline">Andrade Soluciones Tecnológicas</span>
+      </div>
+
+      <nav class="footer__links" aria-label="Enlaces rápidos del pie de página">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Cómo trabajamos</a>
+        <a href="#beneficios">Por qué elegirnos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <p class="footer__copy">
+        © <span id="currentYear">2026</span> ASOTEC — Andrade Soluciones Tecnológicas. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
